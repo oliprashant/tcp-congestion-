@@ -1,0 +1,6 @@
+{
+  "name": "TCP Congestion Control DQN Simulator",
+  "description": "Interactive dashboard for simulating and training TCP congestion control agents using Deep Q-Learning compared to standard TCP Reno and CUBIC algorithms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
